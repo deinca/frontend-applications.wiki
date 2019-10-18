@@ -1,5 +1,5 @@
 ## Maandag 14 Oktober
-We hebben de kick-off gehad van de opdrachtgever.
+Aanwezig bij de kick-off van de opdrachtgever.
  
 ## Dinsdag 15 Oktober
 * De opdracht gestart in Leiden.
