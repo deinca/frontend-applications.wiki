@@ -1,5 +1,8 @@
+* Home
 * Logboek
-* Item 2
-* Item 3
-* Item 4
-* Item 5
+* Week 1
+* Week 2
+* Week 3
+* Week 4
+* Week 5
+* Week 6
