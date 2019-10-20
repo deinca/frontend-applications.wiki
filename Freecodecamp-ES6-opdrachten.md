@@ -13,5 +13,4 @@ Voorbeeld:
 
 **Wel => Function**
 `const magic = () => new Date()
-
 magic();`
