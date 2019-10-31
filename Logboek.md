@@ -12,3 +12,7 @@ Aanwezig bij de kick-off van de opdrachtgever.
 ## Vrijdag 18 Oktober
 * Components maken zodat ik de data kan ophalen en weergeven op mijn app.
 * ES6 opdrachten maken in freecodecamp
+
+## Maandag 28 Oktober
+* Alles weer opfrissen en bekijken wat ik nog kon doen om de sparql data op de website weer te geven.
+
