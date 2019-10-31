@@ -15,4 +15,4 @@ Welkom bij mijn Frontend-Applications wiki! Hieronder kunt uw de sitemap zien va
 ## Logboek
 * [Logboek ](https://github.com/Loquino/Frontend-Applications/wiki/Logboek)
 ### Extra efforts.
-* Aantekeningen - Freecodecamp ES6 opdrachten
+* [Aantekeningen - Freecodecamp ES6 opdrachten](https://github.com/Loquino/Frontend-Applications/wiki/Freecodecamp-ES6-opdrachten)
