@@ -7,3 +7,4 @@
 * [Week 5 ](https://github.com/Loquino/Frontend-Applications/wiki/Week-5)
 * [Week 6 ](https://github.com/Loquino/Frontend-Applications/wiki/Week-6)
 ### Extra efforts
+* [Logboek ](https://github.com/Loquino/Frontend-Applications/wiki/Logboek)
