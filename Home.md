@@ -10,11 +10,11 @@ Tot slot heb ik de bronnen die ik heb gebruikt om mijn eindopdracht terug te vin
 * [Week 1 ](https://github.com/Loquino/Frontend-Applications/wiki/Week-1)
 * [Week 2 ](https://github.com/Loquino/Frontend-Applications/wiki/Week-2)
 
-## Logboek
+## Documentatie
 * [Logboek ](https://github.com/Loquino/Frontend-Applications/wiki/Logboek)
 
 
-### Extra efforts.
+## Extra efforts.
 * [Aantekeningen - Freecodecamp ES6 opdrachten](https://github.com/Loquino/Frontend-Applications/wiki/Freecodecamp-ES6-opdrachten)
 
 ### Bronnen
