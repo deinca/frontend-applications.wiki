@@ -14,7 +14,7 @@ Tot slot heb ik de bronnen die ik heb gebruikt om mijn eindopdracht terug te vin
 * [Logboek ](https://github.com/Loquino/Frontend-Applications/wiki/Logboek)
 
 
-## Extra efforts.
+### Extra efforts.
 * [Aantekeningen - Freecodecamp ES6 opdrachten](https://github.com/Loquino/Frontend-Applications/wiki/Freecodecamp-ES6-opdrachten)
 
 ### Bronnen
