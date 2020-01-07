@@ -1,6 +1,6 @@
 * [Home ](https://github.com/Loquino/Frontend-Applications/wiki)
 ## Documentatie 
-* [React onderzoek](https://github.com/Loquino/Frontend-Applications/react-onderzoek)
+* [React onderzoek](https://github.com/Loquino/frontend-applications/wiki/react-onderzoek)
 * [Concept](https://github.com/Loquino/Frontend-Applications/wiki/concept)
 * [Ontwerp](https://github.com/Loquino/Frontend-Applications/wiki/ontwerp)
 
