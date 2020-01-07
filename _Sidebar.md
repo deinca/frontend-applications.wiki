@@ -1,8 +1,8 @@
 * [Home ](https://github.com/Loquino/Frontend-Applications/wiki)
 ## Documentatie 
-[React onderzoek](https://github.com/Loquino/Frontend-Applications/react-onderzoek)
-[Concept](https://github.com/Loquino/Frontend-Applications/wiki/concept)
-[Ontwerp](https://github.com/Loquino/Frontend-Applications/wiki/ontwerp)
+* [React onderzoek](https://github.com/Loquino/Frontend-Applications/react-onderzoek)
+* [Concept](https://github.com/Loquino/Frontend-Applications/wiki/concept)
+* [Ontwerp](https://github.com/Loquino/Frontend-Applications/wiki/ontwerp)
 
 ## Proces
 * [Week 1 ](https://github.com/Loquino/Frontend-Applications/wiki/Week-1)
