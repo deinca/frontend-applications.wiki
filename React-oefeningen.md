@@ -25,3 +25,6 @@ const JSX =
 </div>
 ;
 ```
+
+## Oefening 2 | **React Functional Components**
+
