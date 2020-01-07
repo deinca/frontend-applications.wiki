@@ -17,6 +17,7 @@ Tot slot heb ik de bronnen die ik heb gebruikt om mijn eindopdracht terug te vin
 
 ### Extra efforts.
 * [Aantekeningen - Freecodecamp ES6 opdrachten](https://github.com/Loquino/Frontend-Applications/wiki/Freecodecamp-ES6-opdrachten)
+* [React oefeningen](https://github.com/Loquino/Frontend-Applications/wiki/react-oefeningen)
 
 ### Bronnen
 
