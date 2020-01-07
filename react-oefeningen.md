@@ -10,3 +10,18 @@ import ReactDOM from 'react-dom';
 ReactDOM.render(<div><ul><li>Item</li><li>Item</li><li>Item</li></ul></div>, document.getElementById('root'));
 
 ```
+**Oefening van freecodecamp.org** | [Bron](https://www.freecodecamp.org/learn/front-end-libraries/react/create-a-complex-jsx-element)
+
+```js
+// write your code here
+const JSX = 
+
+<div>
+<h1>Hello World!</h1>
+<p>This is my first app in react</p>
+<ul>
+<li>With an unoderlist</li>
+</ul>
+</div>
+;
+```
