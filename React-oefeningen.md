@@ -28,3 +28,23 @@ const JSX =
 
 ## Oefening 2 | **React Functional Components**
 
+```js
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+function Myapp (){
+  return (
+    <div>
+    <h1>Loquino el latino</h1>
+    <p>Todo esta chachi si voy a mis vacaciones favoritos como:</p>
+    <ul>
+    <li>The loquino island</li>
+    <li>The lonqinoland</li>
+    <li>The loquinotowers</li>
+    </ul>
+    </div>
+  )  
+};
+
+ReactDOM.render( <Myapp/>, document.getElementById('root'));
+```
