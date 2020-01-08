@@ -34,7 +34,7 @@ import ReactDOM from 'react-dom';
 
 function Myapp (){
   return (
-    <div>
+    <div className="comp1">
     <h1>Loquino el latino</h1>
     <p>Todo esta chachi si voy a mis vacaciones favoritos como:</p>
     <ul>
@@ -47,4 +47,22 @@ function Myapp (){
 };
 
 ReactDOM.render( <Myapp/>, document.getElementById('root'));
+```
+```css
+**Extra challenge**
+
+body { 
+    background: #010101;
+    color: #e1e1e1;
+}
+
+h1 {
+    border-bottom: 1px solid green;
+    padding: 0 0 13px 0;
+}
+
+p {
+    text-transform: uppercase;
+    font-weight: 600;
+}
 ```
