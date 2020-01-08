@@ -5,7 +5,9 @@ Deze framework geeft het volgende mogelijkheden
 Binnen de framework kan je in javascript een HTML DOM maken deze wordt genoemd als JSX. Hiermee kan je verschillende onderdelen maken van een website, dit kan een losse feature zijn of een hele pagina. Door die mogelijkheid kan je de onderdelen zodanig programmeren dat je in een willekeurige site kan installeren, de code wordt hierdoor ook leesbaar voor elk programmeur die aan je app wilt werken. React maakt het hierdoor voor website bouwers het makkelijker om een website te bouwen. 
 
 ## 2 Web Components
+React maakt het mogelijk om eigen componenten te kunnen maken. Dat komt omdat JSX gebruiken en toepassen in een JS functie. Hierdoor kan je de naam van de functie als een parameter meegeven binnen de React.DOM functie. Zo kan verschillende componenten maken en gebruiken in willekeurige gedeeltes van een website.
 
 ## 3 Het wordt bijgehouden door FaceBook
+
 
 ## 4 Wordt erg gevraagd binnen bedrijven
