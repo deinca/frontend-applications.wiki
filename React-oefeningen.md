@@ -66,3 +66,77 @@ p {
     font-weight: 600;
 }
 ```
+## Oefening 3 | **React Parent/Child Component**
+### Parent Component
+```js
+import React from "react"
+import Footer from "./Footer"
+import Header from "./Header"
+import MainContent from "./MainContent"
+
+function App() {
+    return (
+        <div>
+            <Header />
+            <MainContent />
+            <Footer />
+        </div>
+    )
+}
+
+export default App
+```
+
+### Child Components
+```js
+//header section
+import React from 'react';
+
+function Header (){
+    return (
+        <div>
+            <header>
+                <h1>Titel or logo</h1>
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </header>
+        </div>
+    )
+}
+
+export default Header
+```
+```js
+//main section
+import React from 'react';
+
+function MainContent (){
+    return (
+        <div>
+            <main>
+                <h2>This is my main content</h2>
+            </main>
+        </div>
+    )
+}
+
+export default MainContent
+```
+
+```js
+// Deze is al gemaakt door de docent
+import React from "react"
+
+function Footer() {
+    return (
+        <footer>
+            <h3>This is my footer element</h3>
+        </footer>
+    )
+}
+
+export default Footer
+```
