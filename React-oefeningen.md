@@ -67,6 +67,7 @@ p {
 }
 ```
 ## Oefening 3 | **React Parent/Child Component**
+![ReactDom structure](https://github.com/Loquino/frontend-applications/blob/master/proces%20afbeeldingen/React%20capture.JPG)
 ### Parent Component
 ```js
 import React from "react"
