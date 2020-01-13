@@ -173,3 +173,119 @@ REACT
 `<header className="navbar">This is the header</header>`
 NORMAL HTML
 `<header class="navbar">This is the header</header>`
+
+### Complete site + Componeten en CSS
+
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="root"></div>
+        <script src="index.pack.js"></script>
+    </body>
+</html>
+```
+
+```js
+
+// index
+import React from "react"
+import ReactDOM from "react-dom"
+
+import App from "./App"
+
+ReactDOM.render(<App />, document.getElementById("root"))
+
+// App (Parrent js file) 
+import React from "react"
+
+import Header from "./components/Header"
+import MainContent from "./components/MainContent"
+import Footer from "./components/Footer"
+
+function App() {
+    return (
+        <div>
+            <Header />
+            <MainContent />
+            <Footer />
+        </div>
+    )
+}
+
+export default App
+
+// Componenten
+// HEADER
+import React from "react"
+
+function Header() {
+    return (
+        <header className="navbar">This is the header</header>
+    )
+}
+
+export default Header
+
+// MAIN
+
+import React from "react"
+
+function MainContent() {
+    return (
+        <main className="main-content">This is the main section</main>
+    )
+}
+
+export default MainContent
+
+// FOOTER
+import React from "react"
+
+function Footer() {
+    return (
+        <footer className="footer">This is the footer</footer>
+    )
+}
+
+export default Footer
+```
+
+```css
+body {
+    margin: 0;
+}
+
+.navbar {
+    height: 100px;
+    background-color: #333;
+    color: whitesmoke;
+
+    text-align: center;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    height: 5em;
+    background-color: #e1e1e1;
+    padding: 1em;
+    font-size: 16px;
+}
+
+.footer {
+    height: 100px;
+    background-color: #333;
+    color: whitesmoke;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+```
