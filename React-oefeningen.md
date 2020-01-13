@@ -141,4 +141,28 @@ function Footer() {
 
 export default Footer
 ```
+## Oefening 4 | todo list 
+import React from "react"
+
+```js
+function App() {
+    return (
+        <div>
+            <input type="checkbox" />
+            <p>Placeholder text here</p>
+            
+            <input type="checkbox" />
+            <p>Placeholder text here</p>
+            
+            <input type="checkbox" />
+            <p>Placeholder text here</p>
+            
+            <input type="checkbox" />
+            <p>Placeholder text here</p>
+        </div>
+    )
+}
+
+export default App
+```
 https://scrimba.com/p/p7P5Hd/cVwzpCp
