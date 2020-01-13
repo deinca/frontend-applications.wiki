@@ -165,4 +165,6 @@ function App() {
 
 export default App
 ```
-https://scrimba.com/p/p7P5Hd/cVwzpCp
+## Oefening 5 | Styling REACT CSS classes
+
+Bij React is het zo dat je classes kan maken zodanig dat het leesbaar in Vanilla JavaScript DOM API. Dit komt omdat V-JS de classes aanroept op de volgende manier: `document.getElementById("something").className += " new-class-name"` zo kan je classen manipuleren om ze bijvoorbeeld een ander klasnaam te geven.
