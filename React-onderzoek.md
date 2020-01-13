@@ -8,6 +8,6 @@ Binnen de framework kan je in javascript een HTML DOM maken deze wordt genoemd a
 React maakt het mogelijk om eigen componenten te kunnen maken. Dat komt omdat JSX gebruiken en toepassen in een JS functie. Hierdoor kan je de naam van de functie als een parameter meegeven binnen de React.DOM functie. Zo kan je verschillende componenten maken en gebruiken in willekeurige gedeeltes van een website. Daarnaast is het mogelijk om componenten te maken in aparte bestanden, binnen deze bestand moet je altijd react importeren vanuit de react dependencie. Daarna kan je deze expoteren als een component. Deze component kan daarna geimporteerd worden via de index file zodat het mogelijk wordt om via de React.DOM te rederen.
 
 ## 3 Het wordt bijgehouden door FaceBook
-
+Deze framework word onderhouden door FaceBook.
 
 ## 4 Wordt erg gevraagd binnen bedrijven
