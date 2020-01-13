@@ -289,3 +289,32 @@ body {
     align-items: center;
 }
 ```
+## Oefening 6| JSX to JavaScript and Back 
+
+Bij het gebruik maken van JSX moeten we weten dat het een look a like is als normaal HTML maar het is en blijft javaScript xml. Binnen JSX kunnen is het mogelijk om javaScript te gebruiken. Dit is hartikke handig, je moet eens voorstellen dat je bepaalde componenten wil je een (HTML) JSX tag dynamisch maken door het volgende te doen.
+
+### JSX in een line. 
+Hieronder heb je een voobeeld waar je alleen binnen de acolades javaScript kan gebruiken.
+
+```js
+function App(){
+  const firstName = "Loquino"
+  const lastName = "Latino"
+  
+  return (
+<h1>Hallo mijn naam is {firstName +''+ lastName}</h1> // Hallo mijn naam is Loquino Latino
+  )
+}
+```
+### JSX in gedeeltes.
+Hieronder zie een voorbeeld waar je binnen een javaScript gedeelte wee JSX kan gebruiken, zodat je in verschillende stukjes javascript kan gebruiken tussen de acolades.
+```js
+function App(){
+  const firstName = "Loquino"
+  const lastName = "Latino"
+  
+  return (
+<h1>Hallo mijn voornaam is {`${firstName} en mijn achternaam is ${lastName}`}</h1> // Hallo mijn voornaam is Loquino en mijn achternaam is Latino.
+  )
+}
+```
