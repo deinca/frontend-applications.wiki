@@ -11,3 +11,5 @@ React maakt het mogelijk om eigen componenten te kunnen maken. Dat komt omdat JS
 Deze framework word onderhouden door FaceBook.
 
 ## 4 Wordt erg gevraagd binnen bedrijven
+
+Zowel als Vue en React wordt binnen bedrijven vaak gebruik gemaakt van frameworks om applicaties te maken. 
