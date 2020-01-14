@@ -318,3 +318,30 @@ function App(){
   )
 }
 ```
+Oefening 7 | Inline Styling 
+React geeft jou de mogelijkheid om je website dynamischer te maken. Dit kan door inline styling toe te passen binnen JSX. Dit kan op twee manier, hieronder laat ik het zien met een paar voorbeelden. Zo ga ik kijken o
+
+**Normale versie HTML**
+`<h1 style="color: #FF8C00">Good night!</h1>`
+
+## Inline styling objecten binnen JSX tags
+
+`<h1 style="color: #FF8C00">Good {timeOfDay}!</h1>`
+
+## Buiten de inline styling objecten JSX tags
+
+**JSX versie**
+
+```js
+function App() {
+  const styles = {
+    color: "#FF8C00", 
+    backgroundColor: "#FF2D00",
+    fontSize: "200px"
+  }
+  
+  return (
+    <h1 style={styles}>Good {timeOfDay}!</h1>
+  )
+}
+```
