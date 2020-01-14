@@ -324,11 +324,11 @@ React geeft jou de mogelijkheid om je website dynamischer te maken. Dit kan door
 **Normale versie HTML**
 `<h1 style="color: #FF8C00">Good night!</h1>`
 
-## Inline styling objecten binnen JSX tags
+### Inline styling objecten binnen JSX tags
 
 `<h1 style="color: #FF8C00">Good {timeOfDay}!</h1>`
 
-## Buiten de inline styling objecten JSX tags
+### Buiten de inline styling objecten JSX tags
 
 **JSX versie**
 
