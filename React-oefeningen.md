@@ -319,7 +319,7 @@ function App(){
 }
 ```
 Oefening 7 | Inline Styling 
-React geeft jou de mogelijkheid om je website dynamischer te maken. Dit kan door inline styling toe te passen binnen JSX. Dit kan op twee manier, hieronder laat ik het zien met een paar voorbeelden. Zo ga ik kijken o
+React geeft jou de mogelijkheid om je website dynamischer te maken. Dit kan door inline styling toe te passen binnen JSX. Dit kan op twee manier, hieronder laat ik het zien met een paar voorbeelden. Zo ga het verschil tussen die twee manieren laten zien maar ook het verschil tussen de normale HTML versie JSX.
 
 **Normale versie HTML**
 `<h1 style="color: #FF8C00">Good night!</h1>`
