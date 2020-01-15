@@ -383,4 +383,10 @@ function App() {
 export default App
 ```
 ## Oefening 9 | React props
-Binnen react wordt er een parameter props gebruikt om bepaalde data in te laden in bepaalde gedeeltes binnen een functionele multiple component. 
+Binnen react wordt er een parameter props gebruikt om bepaalde data in te laden in bepaalde gedeeltes binnen een functionele multiple component. Binnen de tutorial die heb gevolgd, wordt deze parameter uitgelegd binnen twee gedeeltes.
+
+### Concept 1 | Attributes binnen HTML
+Binnen deze concept wordt de props vergeleken met de attributes in HTML. Binnen deze HTML kan je in bepaalde HTML tags attributes meegeven zoals:
+```html
+ href="http//:www.jouwebsite", src="./jouwafbeelding" type="checkbox" ect.
+```
