@@ -382,3 +382,5 @@ function App() {
 
 export default App
 ```
+## Oefening 9 | React props
+Binnen react wordt er een parameter props gebruikt om bepaalde data in te laden in bepaalde gedeeltes binnen een functionele multiple component. 
