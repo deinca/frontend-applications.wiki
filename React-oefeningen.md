@@ -345,3 +345,40 @@ function App() {
   )
 }
 ```
+
+## Oefening 8 | Multiple component call
+
+### Child component
+```js
+import React from "react"
+
+function TodoItem() {
+    return (
+        <div className="todo-item">
+            <input type="checkbox" />
+            <p>Placeholder text here</p>
+        </div>
+    )
+}
+
+export default TodoItem
+```
+### Parrent component
+
+```js
+import React from "react"
+import TodoItem from "./TodoItem"
+
+function App() {
+    return (
+        <div className="todo-li">
+            <TodoItem />
+            <TodoItem />
+            <TodoItem />
+            <TodoItem />
+        </div>
+    )
+}
+
+export default App
+```
