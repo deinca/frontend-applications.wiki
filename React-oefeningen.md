@@ -392,7 +392,7 @@ Binnen deze concept wordt de props vergeleken met de attributes in HTML. Binnen 
         <a href="https://google.com">This is a link</a>
         <input placeholder="First Name" name="" type=""/>
         <img src=""/>
-    </body>
+</body>
 ```
 ## Zo kan je het gebruiken | Reuseable Components
-Binnen react kunnen we multiple functional components maken.
+Binnen react kunnen we multiple functional components maken (dat is hoe ik het benoem). Dit kan je toepassen voor verschillende doelen. Het meest gebruikte doel is om deze 
