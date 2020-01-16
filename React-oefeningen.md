@@ -385,8 +385,14 @@ export default App
 ## Oefening 9 | React props
 Binnen react wordt er een parameter props gebruikt om bepaalde data in te laden in bepaalde gedeeltes binnen een functionele multiple component. Binnen de tutorial die heb gevolgd, wordt deze parameter uitgelegd binnen twee gedeeltes.
 
-### Concept 1 | Attributes binnen HTML
-Binnen deze concept wordt de props vergeleken met de attributes in HTML. Binnen deze HTML kan je in bepaalde HTML tags attributes meegeven zoals:
+### Concept | Attributes binnen HTML
+Binnen deze concept wordt de props vergeleken met de attributes in HTML. Binnen deze HTML kan je in bepaalde HTML tags attributes meegeven zoals: href="http//:www.jouwebsite", src="./jouwafbeelding" type="checkbox" ect.
 ```html
- href="http//:www.jouwebsite", src="./jouwafbeelding" type="checkbox" ect.
+<body>
+        <a href="https://google.com">This is a link</a>
+        <input placeholder="First Name" name="" type=""/>
+        <img src=""/>
+    </body>
 ```
+## Zo kan je het gebruiken | Reuseable Components
+Binnen react kunnen we multiple functional components maken.
