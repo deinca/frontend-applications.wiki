@@ -434,4 +434,36 @@ function addNumbers(a, b) {
 addNumbers(5, 10) // 15
 adsNumbers(13, 20) // 33
 ```
-Een dynamische functie zoals je hierboven ziet, maak je voor het doel om ze te hergebruiken.
+Een dynamische functie zoals je hierboven ziet, maak je voor het doel om het programma te gebruiken met verschillende parameters. (Is zeg maar te vergelijken met een gummybears fabriek, in deze fabriek is er een sjabloon gemaakt zodat alle beertjes hetzelde vorm krijgen maar je kan ze andere kleuren met geven.)
+
+Binnen React wordt dit ook gebruiken met een parameter die heet PROPS deze parameter haalt alle properties die een geëxporteerde component mee krijgt. Hieronder laat ik dat zien met een voorbeeld.
+
+**COMPONENT**
+```js
+import React from "react"
+
+function ContactCard(props) {
+    return (
+        <div className="contact-card">
+            <img src={props.imgUrl}/>
+            <h3>{props.name}</h3>
+            <p>Phone: {props.phone}</p>
+            <p>Email: {props.email}</p>
+        </div>
+    )
+}
+
+export default ContactCard
+```
+**GEEXPORTEERDE COMPONENT MET PROPERTIES**
+```js
+
+            <ContactCard 
+                name="Mr. Whiskerson" 
+                imgUrl="http://placekitten.com/300/200" 
+                phone="(212) 555-1234" 
+                email="mr.whiskaz@catnap.meow"
+            />
+```
+
+UITLEGG!!
