@@ -422,6 +422,16 @@ function ContactCard() {
 
 export default ContactCard
 ```
-
+Van deze component maken we straks functionele component en hierdoor kunnen we een dynamisch en multiple componenten. Voor dat dat gebeurt moeten we eerste weten wat de essentie is van het maken van een dynamische functie. Hieronder laat ik dit zien met een voorbeeld: 
 ```js
+// Hieronder maken we een functie waar er twee parameters worden meegegeven. 
+// Deze parameters worden terug geroepen met een functie dat `a` en `b` bij elkaar worden geteld.
+
+function addNumbers(a, b) {
+    return a + b
+}
+// Hierdoor kan je deze functie altijd gebruiken voor verschillende uitkomsten zoals hieronder.
+addNumbers(5, 10) // 15
+adsNumbers(13, 20) // 33
 ```
+Een dynamische functie zoals je hierboven ziet, maak je voor het doel om ze te hergebruiken.
