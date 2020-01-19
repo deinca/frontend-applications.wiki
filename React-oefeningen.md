@@ -395,4 +395,33 @@ Binnen deze concept wordt de props vergeleken met de attributes in HTML. Binnen 
 </body>
 ```
 ## Zo kan je het gebruiken | Reuseable Components
-Binnen react kunnen we multiple functional components maken (dat is hoe ik het benoem). Dit kan je toepassen voor verschillende doelen. Het meest gebruikte doel is om deze 
+Binnen react kunnen we multiple functional components maken (dat is hoe ik het benoem). Dit kan je toepassen voor verschillende doelen. Een doel hiervan is om content blokken dynamisch te maken. Hiervoor moet je denken aan blokken met bij voorbeeld:
+1. [Afbeelding]
+2. [Titel]
+3. [Autor]
+4. [Datum]
+
+Deze elementen van een content blok of card zien we vaak op FaceBook of YouTube. Deze content kan dynamischer door ze in een list te zetten zodat je zo een website hebt met verschillende opgestapelde cards of content naast elkaar. De content die erop komt word uit een dataset opgehaald en gecompiled door de framework en vormgegeven door de client site in de browser. Dit uitgelegd kan ik hieronder met een voorbeeld verder uitleggen hoe een React component die kan en wat het mogelijk maakt dat dit uitgevoerd kan worden met de props parameter.
+
+## Uitleg React Props
+Om te beginnen laat ik hieronder een normale child component zien:
+
+```js
+import React from "react"
+
+function ContactCard() {
+    return (
+        <div className="contact-card">
+            <img src="http://placekitten.com/300/200"/>
+            <h3>Mr. Whiskerson</h3>
+            <p>Phone: (212) 555-1234</p>
+            <p>Email: mr.whiskaz@catnap.meow</p>
+        </div>
+    )
+}
+
+export default ContactCard
+```
+
+```js
+```
