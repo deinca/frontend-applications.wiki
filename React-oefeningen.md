@@ -480,7 +480,7 @@ export default ContactCard
 ```
 Met de componenten hierboven kunnen we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes).
 
-## In het praktijk 
+### In het praktijk 
 
 **INDEX**
 
