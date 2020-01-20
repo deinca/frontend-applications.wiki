@@ -480,3 +480,92 @@ export default ContactCard
 ```
 Met de componenten hierboven kunnen we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes).
 
+### In het praktijk 
+
+**INDEX**
+
+```js
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+import App from './App';
+
+ReactDOM.render(<App />, document.getElementById('root'));
+```
+
+**APPLICATIE**
+
+```js
+import React from 'react';
+
+import MyJoke from './Joke.js';
+
+function App(){
+  return (
+    <div>
+      <MyJoke joke={{
+          titel:"Joke 1",
+          comment:"Het leven is wat men wilt zien"
+      }}/>
+        <MyJoke joke={{
+            titel:"Joke 2",
+            comment:"Wat maken we van een kebab!?"
+        }}/>
+      <MyJoke joke={{
+          titel:"Joke 3",
+          comment:"ORK ORK ORK eten doe je met een fork"
+      }}/>  
+    </div>
+  )  
+};
+
+export default App;
+```
+
+**COMPONENT**
+
+```js
+import React from 'react'
+import App from './App.js'
+
+function MyJokes(props){
+    return (
+     <div className="block">
+        <h1>{props.joke.titel}</h1>
+        <p>{props.joke.comment}</p>
+     </div>   
+    )
+}
+
+export default MyJokes
+```
+
+**HTML**
+
+```html
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="root"></div>
+        <script src="index.pack.js"></script>
+    </body>
+</html>
+```
+
+**CSS**
+
+```css
+body {
+    margin: 0 5%;
+}
+
+.block {
+    background: #ececec;
+    padding: 1em;
+    margin-bottom: 1em;
+    border-radius: 5px;
+    box-shadow: #000 0px 0.5px 5px;
+}
+```
