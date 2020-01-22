@@ -569,8 +569,21 @@ body {
 }
 ```
 ## Oefening 10 | Mapping Components 
-Met de vorige oefening konden we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes). Dit noemen nerds Mapping. Mapping houd in dat je een high order function maakt. Deze functie draait tot aan de laatste dat dat die vind in de dataset. De dataset die in JSON gemaakt is, wordt er objecten met waardes gelezen. De high order function leest door middel van de map method alle objecten en kan je de waardes binnen het object gebruiken om ze weer te geven in een component. De waardes geef da mee als properties zodat de components de waardes lezen binnen props parameter. Dit laat ik hieronder met een voorbeeld zien. Je kan dit op twee manieren doen.
+Met de vorige oefening konden we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes). Dit noemen nerds Mapping. Mapping houd in dat je een high order function maakt. Deze functie draait tot aan de laatste data dat hij vind in de dataset. De dataset die in JSON gemaakt is, wordt er objecten met waardes gelezen. De high order function leest door middel van de map method alle objecten en kan je de waardes binnen het object gebruiken om ze weer te geven in een component. De waardes geef da mee als properties zodat de components de waardes lezen binnen props parameter. Dit laat ik hieronder met een voorbeeld zien. Je kan dit op twee manieren doen.
 
-### Extend function
+### Extend higher order function
 
-### Arrow function
+```js
+ const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] // dit is de data, deze wordt gezet in een variable "NUMS"
+    const doubled = nums.map(function(num) { // in de variable doubled wordt de .map method met een functie zodat 
+        return num * 2
+    })
+    console.log(doubled) // [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+    
+```
+### Arrow higher order function
+```js
+ const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] 
+    const doubled = nums.map( num => num * 2) 
+    console.log(doubled) // [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+```
