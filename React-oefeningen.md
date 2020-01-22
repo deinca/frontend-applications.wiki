@@ -569,4 +569,8 @@ body {
 }
 ```
 ## Oefening 10 | Mapping Components 
-Met de vorige oefening konden we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes). Dit noemen nerds Mapping. Mapping houd in dat je een high order function maakt. Deze functie draait tot aan de laatste dat dat die vind in de dataset. De dataset die in JSON gemaakt is, wordt er objecten met waardes gelezen. De high order function leest door middel van de map method 
+Met de vorige oefening konden we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes). Dit noemen nerds Mapping. Mapping houd in dat je een high order function maakt. Deze functie draait tot aan de laatste dat dat die vind in de dataset. De dataset die in JSON gemaakt is, wordt er objecten met waardes gelezen. De high order function leest door middel van de map method alle objecten en kan je de waardes binnen het object gebruiken om ze weer te geven in een component. De waardes geef da mee als properties zodat de components de waardes lezen binnen props parameter. Dit laat ik hieronder met een voorbeeld zien. Je kan dit op twee manieren doen.
+
+### Extend function
+
+### Arrow function
