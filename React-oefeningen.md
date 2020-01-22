@@ -478,7 +478,6 @@ export default ContactCard
          }
 />
 ```
-Met de componenten hierboven kunnen we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes).
 
 ### In het praktijk 
 
@@ -569,3 +568,5 @@ body {
     box-shadow: #000 0px 0.5px 5px;
 }
 ```
+## Oefening 10 | Mapping Components 
+Met de vorige oefening konden we alleen multiple componenten met dezelfde waardes herbouwen. Nu we dit begrijpen kunnen we naar de volgende stap en dat is een REUSEABLE componenten maken met een willekeurige data (verschillende waardes). Dit noemen nerds Mapping. Mapping houd in dat je een high order function maakt. Deze functie draait tot aan de laatste dat dat die vind in de dataset. De dataset die in JSON gemaakt is, wordt er objecten met waardes gelezen. De high order function leest door middel van de map method 
