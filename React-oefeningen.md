@@ -581,9 +581,20 @@ Met de vorige oefening konden we alleen multiple componenten met dezelfde waarde
     console.log(doubled) // [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
     
 ```
-### Arrow higher order function
+### Arrow higher order function single
 ```js
  const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] 
     const doubled = nums.map( num => num * 2) 
+    console.log(doubled) // [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+```
+
+### Arrow higher order function multiple
+```js
+ const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] 
+    const doubled = nums.map( num => {
+                    return (
+                             num * 2
+                           )
+                    }) 
     console.log(doubled) // [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
 ```
