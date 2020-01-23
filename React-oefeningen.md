@@ -627,8 +627,9 @@ function App() {
 
 export default App
 ```
-```js
 //PRODUCT CHILD COMPONENT
+```js
+
 import React from 'react';
 import App from './App.js';
 
@@ -644,3 +645,4 @@ function Product(props){
 
 export default Product;
 ```
+UITLEG!!
