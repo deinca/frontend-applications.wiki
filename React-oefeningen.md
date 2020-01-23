@@ -598,3 +598,49 @@ Met de vorige oefening konden we alleen multiple componenten met dezelfde waarde
                     }) 
     console.log(doubled) // [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
 ```
+###  In het praktijk
+// INDEX
+
+```js
+import React from 'react'
+import ReactDOM from 'react-dom'
+
+import App from "./App"
+
+ReactDOM.render(<App />, document.getElementById('root'))
+```
+// APP COMPONENT
+```js
+import React from "react";
+import Product from './Product';
+import productsData from "./vschoolProducts";
+
+function App() {
+    const productComponents = productsData.map(product => <Product key={product.id} 
+    name={product.name} description={product.description} price={product.price}/>)
+  return (
+    <div>
+        {productComponents}
+    </div>
+  )
+}
+
+export default App
+```
+```js
+//PRODUCT CHILD COMPONENT
+import React from 'react';
+import App from './App.js';
+
+function Product(props){
+    return (
+        <div>
+            <h1>{props.name}</h1>
+            <p>{props.description}</p> 
+            <p>{props.price}</p>
+        </div>
+    )
+}
+
+export default Product;
+```
