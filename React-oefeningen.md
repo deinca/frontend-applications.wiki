@@ -613,9 +613,11 @@ ReactDOM.render(<App />, document.getElementById('root'))
 ```js
 import React from "react";
 import Product from './Product';
-import productsData from "./vschoolProducts";
+import productsData from "./vschoolProducts"; // hiermee haal ik de database op
 
 function App() {
+// Hieronder maak ik een variable waar ik met de .map method een loop maak door de data. Binnen de .map method parameter wordt er gezegt dat voor elke data haal je de product component en maak je properties aan met de data values die je wilt meegeven als props in de componeten.
+
     const productComponents = productsData.map(product => <Product key={product.id} 
     name={product.name} description={product.description} price={product.price}/>)
   return (
@@ -645,4 +647,3 @@ function Product(props){
 
 export default Product;
 ```
-UITLEG!!
