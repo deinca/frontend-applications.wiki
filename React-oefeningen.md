@@ -647,3 +647,34 @@ function Product(props){
 
 export default Product;
 ```
+## Oefening react todo phase 3
+```js
+import React from "react"
+import TodoItem from "./TodoItem"
+import todosData from "./todosData"
+
+function App() {
+    const TodoComponenten = todosData.map(list => <TodoItem key={list.id} value={list.completed} name={list.text}/>)
+    return (
+        <div className="todo-list">
+            {TodoComponenten}
+        </div>
+    )
+}
+
+export default App
+```
+```js
+import React from "react"
+
+function TodoItem(props) {
+    return (
+        <div className="todo-item">
+            <input type="checkbox" checked={props.value}/>
+            <p>{props.name}</p>
+        </div>
+    )
+}
+
+export default TodoItem
+```
