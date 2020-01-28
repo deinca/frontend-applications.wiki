@@ -678,3 +678,4 @@ function TodoItem(props) {
 
 export default TodoItem
 ```
+Oefening 11 | Class-based Component
