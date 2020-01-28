@@ -790,11 +790,11 @@ export default App
 ```js
 import React from "react"
 
-class App extends React.Component {
-    constructor() {
-        super()
-        this.state = {
-            name:'Loquino',
+class App extends React.Component {  // Hier beginnen we met de class aan te maken.
+    constructor() {  // Er wordt een constructor aan gemaakt om waardes mee te geven.
+        super() // met goederen uit de class moethode 
+        this.state = { // Met deze state maken we een object
+            name:'Loquino', // met bepaalde objecten
             age:'25'
         }
     }
