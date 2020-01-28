@@ -678,4 +678,9 @@ function TodoItem(props) {
 
 export default TodoItem
 ```
-Oefening 11 | Class-based Component
+## Oefening 11 | Class-based Component
+In de opdrachten dat ik hiervoor heb gemaakt heb ik functies gebruikt om componenten aan te maken. Deze componenten. 
+
+```js
+
+```
