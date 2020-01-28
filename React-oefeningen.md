@@ -679,8 +679,88 @@ function TodoItem(props) {
 export default TodoItem
 ```
 ## Oefening 11 | Class-based Component
-In de opdrachten dat ik hiervoor heb gemaakt heb ik functies gebruikt om componenten aan te maken. Deze componenten. 
+In de opdrachten dat ik hiervoor heb gemaakt heb ik functies gebruikt om componenten aan te maken. Deze componenten kunnen ook worden gebouwd met EJS 6 classes. Zo kan je digitale logica meegeven in binnen het `render` method. Dit betekent dat de logica eerst wordt uitgevoerd voordat de class uitgevoerd wordt. Hieronder laat ik de twee versies zien:
 
 ```js
+import React from "react"
+import ReactDOM from "react-dom"
 
+class App extends React.Component{
+    render(){
+        return (
+            <div>
+                <Header username='Loquino'/>
+                <Greeting />
+            </div>
+        )
+    }
+}
+// // #1
+// class App exten() {
+//     return (
+//         <div>
+//             <Header />
+//             <Greeting />
+//         </div>
+//     )
+// }
+class Header extends React.Component{
+    render (){
+        return (
+        <header>
+            <p>Welcome, {this.props.username}!</p>
+        </header>
+        )
+    }
+}
+
+// // #2
+// function Header(props) {
+//     return (
+//         <header>
+//             <p>Welcome, {props.username}!</p>
+//         </header>
+//     )
+// }
+
+class Greeting extends React.Component{
+    render (){
+        const date = new Date()
+        const hours = date.getHours()
+        
+        let timeOfDay
+    
+        if (hours < 12) {
+            timeOfDay = "morning"
+        } else if (hours >= 12 && hours < 17) {
+            timeOfDay = "afternoon"
+        } else {
+            timeOfDay = "night"
+        }
+        
+        return (
+            <h1>Good {timeOfDay} to you, sir or madam!</h1>
+        )
+    }
+}
+
+// // #3
+// function Greeting() {
+//     const date = new Date()
+//     const hours = date.getHours()
+//     let timeOfDay
+    
+//     if (hours < 12) {
+//         timeOfDay = "morning"
+//     } else if (hours >= 12 && hours < 17) {
+//         timeOfDay = "afternoon"
+//     } else {
+//         timeOfDay = "night"
+//     }
+//     return (
+//         <h1>Good {timeOfDay} to you, sir or madam!</h1>
+//     )
+// }
+
+ReactDOM.render(<App />, document.getElementById("root"))
 ```
