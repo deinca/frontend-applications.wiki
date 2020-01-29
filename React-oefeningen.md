@@ -811,3 +811,43 @@ class App extends React.Component {  // Hier beginnen we met de class aan te mak
 export default App
 
 ```
+### State practice 2
+
+```js
+// We zetten import open zodat we de react libery kunnen gebruiken
+import React, {Component} from 'react';
+
+// We maken een class aan waarbij we een React component aanmaken 
+class App extends React.Component {
+// We zetten binnen deze component een constructor, 
+// zodat we gebruik kunnen maken van de state 
+// (_The State of a component is an object that holds some 
+// information that may change over the lifetime of the component.(“ReactJS | State in React - GeeksforGeeks,” 2018)_).
+    constructor(){
+        super(); // Super functie is vraagt de parrent class om de goederen te gebruiken
+                //(https://stackoverflow.com/questions/40433463/what-does-calling-super-in-a-react-constructor-do)
+        this.state = {
+            estado: false
+        }
+    }
+// Met de Render methode kunnen we logica meegeven voor dat de component uitgevoerd wordt binnen de return functie.
+    render(){
+// We maken een let variabel ( zie het als een potje waar we straks de waardes binnen de state in de constructor methode kunnen veranderen)
+        let elEstado
+// We maken een if else condition functie zodat we een bepaalde logica kunnen meegeven aan de state. 
+        if (this.state.estado === true){
+            elEstado = 'Estas'
+        }
+        else {
+            elEstado = 'No estas'
+        }
+        return(
+            <div>
+                <h1>{elEstado} en linea!</h1>
+            </div>
+        )
+    }
+}
+
+export default App
+```
