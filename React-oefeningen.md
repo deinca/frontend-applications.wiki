@@ -852,4 +852,8 @@ class App extends React.Component {
 
 export default App
 ```
+## Oefening 12 | Handling Events in React
 
+```js
+
+```
