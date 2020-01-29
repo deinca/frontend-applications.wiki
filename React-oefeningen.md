@@ -835,14 +835,15 @@ class App extends React.Component {
 // We maken een let variabel ( zie het als een potje waar we straks de waardes binnen de state in de constructor methode kunnen veranderen)
         let elEstado
 // We maken een if else condition functie zodat we een bepaalde logica kunnen meegeven aan de state. 
-        if (this.state.estado === true){
-            elEstado = 'Estas'
+        if (this.state.estado === true){ // Als de waarde van de state object is waar (true) zet de onderstaande conditie zien
+            elEstado = 'Estas' // Estas en linea!
         }
-        else {
+        else {  // Als waarde niet waar (false) is, zet de onderstaande conditie
             elEstado = 'No estas'
         }
         return(
             <div>
+                // Binnen de JSX roep de state object op.
                 <h1>{elEstado} en linea!</h1>
             </div>
         )
