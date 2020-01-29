@@ -856,7 +856,7 @@ export default App
 
 ```js
 import React from "react"
-
+//Hieronder in een functie waar die 'I was clicked' uitprint, deze functie wordt later geroepen binnen een mouse event propertie geroepen/gebruikt
 function handleClick() {
     console.log("I was clicked")
 }
@@ -866,6 +866,7 @@ function handleClick() {
 function App() {
     return (
         <div>
+            // Ik maak hier een anomymous arrow function zodat de mouse event in de conlose.log 'I was hovered' kan uitprinten als ik over de afbeelding met mijn mouse hover.
             <img onMouseOver={() => console.log('I was hovered')} src="https://www.fillmurray.com/200/100"/>
             <br />
             <br />
