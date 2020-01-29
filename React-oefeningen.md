@@ -870,6 +870,7 @@ function App() {
             <img onMouseOver={() => console.log('I was hovered')} src="https://www.fillmurray.com/200/100"/>
             <br />
             <br />
+            // hieronder wordt een mouse event gebruikt die uit de handleClick wordt geroepen.
             <button onClick={handleClick}>Click me</button>
         </div>
     )
