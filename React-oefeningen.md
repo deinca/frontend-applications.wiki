@@ -891,24 +891,31 @@ class App extends React.Component {
         this.state = {
             count: 0
         }
+// Om de waardes van de state te kunnen veranderen ga ik mijn eigen method functie aanmaken. 
         this.handleClick = this.handleClick.bind(this)
     }
-    
+
+// Hieronder maken we een eigen method waar een functie wordt uitgevoerd zodra er op de onClick React event wordt gelickt
     handleClick() {
-        this.setState(prevState => { 
+// Binnen deze method wordt er een React setState method gebruikt.
+        this.setState(prevState => {  
+// In deze setState maken we een functie waar de ik de waarde van de parrent sate kan veranderen door de waarde op te tellen binnen een object. Deze vraag ik terug met de return in een anonymous function waar ik een parameter gebruikt met de huidige waarde in de state.
             return {
                 count: prevState.count +1
             }
-            // function  (prevState){
+
+// hieronder een aantekening van een normale functie ipv een arrow functie.
+            // function  (prevState){ 
             //     return {
             //         count: prevState.count +1
             //     }
         })
     }
-    
+
     render() {
         return (
             <div>
+
                 <h1>{this.state.count}</h1>
                 <button onClick={this.handleClick}>Change!</button>
             </div>
