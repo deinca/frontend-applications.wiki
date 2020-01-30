@@ -899,7 +899,9 @@ class App extends React.Component {
     handleClick() {
 // Binnen deze method wordt er een React setState method gebruikt.
         this.setState(prevState => {  
-// In deze setState maken we een functie waar de ik de waarde van de parrent sate kan veranderen door de waarde op te tellen binnen een object. Deze vraag ik terug met de return in een anonymous function waar ik een parameter gebruikt met de huidige waarde in de state.
+// In deze setState maken we een functie waar de ik de waarde van de parrent sate kan veranderen door de waarde op te 
+// tellen binnen een object. Deze vraag ik terug met de return in een anonymous function waar ik een parameter gebruikt 
+// met de huidige waarde in de state.
             return {
                 count: prevState.count +1
             }
