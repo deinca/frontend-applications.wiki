@@ -915,8 +915,9 @@ class App extends React.Component {
     render() {
         return (
             <div>
-
+                // Hieronder haal de waarde binnen de huidige state in een h1
                 <h1>{this.state.count}</h1>
+                // Hieronder haal ik de waaarde (binnen deze class) uit de handleClick method.
                 <button onClick={this.handleClick}>Change!</button>
             </div>
         )
