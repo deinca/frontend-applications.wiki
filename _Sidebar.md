@@ -10,6 +10,9 @@
 
 ### Logboek
 * [Logboek ](https://github.com/Loquino/Frontend-Applications/wiki/Logboek)
+
 ### Extra efforts.
 * [Aantekeningen - Freecodecamp ES6 opdrachten](https://github.com/Loquino/Frontend-Applications/wiki/Freecodecamp-ES6-opdrachten)
 * [React Oefeningen - freecodecamp](https://github.com/Loquino/frontend-applications/wiki/react-oefeningen)
+### Reflectie
+* [React Reflectie](https://github.com/Loquino/frontend-applications/wiki/Reflectie)
