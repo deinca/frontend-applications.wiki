@@ -1,5 +1,3 @@
-## React reflectie
-
 Op basis van mijn ervaring.
 
 Dit vind ik goed:
